@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emirates PulseOps - Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        emirates: {
+                            red: '#FF0000',
+                            gold: '#FFD700',
+                            darkred: '#CC0000',
+                            lightgold: '#FFF8DC'
+                        },
+                        dark: {
+                            bg: '#1a1a1a',
+                            card: '#2d2d2d',
+                            border: '#404040'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .toggle-dark { cursor: pointer; }
+    </style>
+</head>
+<body class="min-h-screen bg-white dark:bg-dark-bg transition-colors duration-200">
+    <!-- Header -->
+    <header class="bg-white dark:bg-dark-card border-b border-gray-200 dark:border-dark-border shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-emirates-red">
+                        Emirates PulseOps
+                    </h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="toggle-dark px-3 py-1 text-sm bg-gray-100 dark:bg-gray-700 rounded-md">
+                        Toggle Dark Mode
+                    </button>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        <span class="text-sm text-gray-600 dark:text-gray-300">AI Ops Connected</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">
+                Operations Dashboard
+            </h2>
+            <p class="text-lg text-gray-600 dark:text-gray-300">
+                Real-time monitoring of pilot wellness, aircraft status, and operational efficiency
+            </p>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Operational Health Card -->
+            <div class="bg-white dark:bg-dark-card rounded-lg shadow-sm border border-gray-200 dark:border-dark-border p-6">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">
+                    Operational Health
+                </h3>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">On-Time Performance</span>
+                        <span class="text-lg font-bold text-green-600">94.2%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Crew Coverage</span>
+                        <span class="text-lg font-bold text-emirates-gold">98.7%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Fleet Availability</span>
+                        <span class="text-lg font-bold text-blue-600">96.1%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Alerts Card -->
+            <div class="bg-white dark:bg-dark-card rounded-lg shadow-sm border border-gray-200 dark:border-dark-border p-6">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">
+                    Live Alerts
+                </h3>
+                <div class="space-y-3">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 bg-yellow-500 rounded-full"></div>
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Crew fatigue alert - Flight EK205</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 bg-red-500 rounded-full"></div>
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Maintenance due - A6-EUA</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Gate change - Terminal 3</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Card -->
+            <div class="bg-white dark:bg-dark-card rounded-lg shadow-sm border border-gray-200 dark:border-dark-border p-6">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">
+                    Today's Summary
+                </h3>
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Total Flights</span>
+                        <span class="text-lg font-bold text-gray-900 dark:text-white">247</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Active Crew</span>
+                        <span class="text-lg font-bold text-gray-900 dark:text-white">1,432</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-gray-600 dark:text-gray-300">Passengers</span>
+                        <span class="text-lg font-bold text-gray-900 dark:text-white">89,234</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Message -->
+        <div class="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <div class="w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center">
+                        <span class="text-white text-xs">ℹ</span>
+                    </div>
+                </div>
+                <div class="ml-3">
+                    <p class="text-sm text-blue-800 dark:text-blue-200">
+                        Dashboard is running with simulated data. Real-time integration will be available once Kiro hooks are configured.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Dark mode toggle functionality
+        const toggleButton = document.querySelector('.toggle-dark');
+        const html = document.documentElement;
+        
+        toggleButton.addEventListener('click', () => {
+            html.classList.toggle('dark');
+        });
+    </script>
+</body>
+</html>
